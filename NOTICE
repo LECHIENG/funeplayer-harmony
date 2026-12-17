@@ -1,0 +1,29 @@
+Zune Player for HarmonyOS NEXT
+==============================
+
+This project is a HarmonyOS NEXT port of funeplayer.
+
+Upstream project: funeplayer — https://github.com/seilent/funeplayer
+  "Launcher and music player for Android DAPs, built on the funeOS audio engine."
+  Copyright (c) seilent and funeplayer contributors, licensed under GPL-3.0-or-later.
+
+UI kit: funekit — https://github.com/seilent/funekit (GPL-3.0-or-later), used as reference
+for the visual design, colour tokens, glyph tables and drawing metrics reproduced in
+entry/src/main/ets/kit and entry/src/main/ets/gen.
+
+This port reproduces the visual design and behaviour of funeplayer in ArkTS/ArkUI and is
+distributed under the same license, GNU General Public License v3.0 or later (see LICENSE).
+
+Bundled third-party resources (taken from the upstream project as-is):
+  - entry/src/main/resources/rawfile/fonts/nanumgothic_bold.ttf
+  - entry/src/main/resources/rawfile/fonts/notosanshans_demilight.otf
+  - entry/src/main/resources/rawfile/fonts/notoserifjp.otf
+  - entry/src/main/resources/rawfile/fonts/selawk*.ttf
+  These fonts remain under their own licenses (SIL Open Font License 1.1 and/or the terms
+  under which the upstream project distributes them).
+
+  - entry/src/main/resources/rawfile/tracks/*.mp3 are short synthetic test tones generated
+    with ffmpeg (Lavf/Lavc) for demonstration purposes only.
+
+"Zune" is a trademark of Microsoft Corporation. This project is an independent,
+unaffiliated fan port and is not endorsed by or affiliated with Microsoft.

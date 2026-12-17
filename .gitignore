@@ -1,0 +1,14 @@
+# build outputs
+/build/
+/entry/build/
+/.hvigor/
+/oh_modules/
+/entry/oh_modules/
+/entry/.cxx/
+/.idea/
+*.hap
+*.app
+*.log
+local.properties
+.sign/
+/entry/.preview/

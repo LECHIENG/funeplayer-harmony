@@ -1,0 +1,6 @@
+{
+  "name": "libaudioprobe.so",
+  "types": "./index.d.ts",
+  "version": "0.0.1",
+  "description": "WS2-0 audio decode spike"
+}

@@ -1,0 +1,39 @@
+{
+  app: {
+    // 签名材料放在 .sign/sign-config.json5（已 gitignore，口令不进版本库）
+    signingConfigs: [],
+    products: [
+      {
+        name: 'default',
+        // 引用 .sign/sign-config.json5 里的 default 配置（口令不进版本库）
+        signingConfig: 'default',
+        // 设备是 HarmonyOS 7.0.0.111（API 26 / SDK 26.0.0），高于此值会装不上
+        compatibleSdkVersion: '26.0.0',
+        runtimeOS: 'HarmonyOS',
+        targetSdkVersion: '26.0.0',
+      },
+    ],
+    buildModeSet: [
+      {
+        name: 'debug',
+      },
+      {
+        name: 'release',
+      },
+    ],
+  },
+  modules: [
+    {
+      name: 'entry',
+      srcPath: './entry',
+      targets: [
+        {
+          name: 'default',
+          applyToProducts: [
+            'default',
+          ],
+        },
+      ],
+    },
+  ],
+}

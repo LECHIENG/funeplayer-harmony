@@ -1,0 +1,32 @@
+﻿{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Zune Player entry module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Zune Player"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Zune Player"
+    },
+    {
+      "name": "app_name",
+      "value": "Zune Player"
+    },
+    {
+      "name": "photo_permission_reason",
+      "value": "用于在相册页面读取系统相册中的照片"
+    },
+    {
+      "name": "photo_write_permission_reason",
+      "value": "用于在相册页面删除系统相册中的照片和视频"
+    },
+    {
+      "name": "file_access_persist_reason",
+      "value": "用于在用户通过文件选择器选取本地音乐文件夹后持久化访问该文件夹，以便下次启动继续播放"
+    }
+  ]
+}

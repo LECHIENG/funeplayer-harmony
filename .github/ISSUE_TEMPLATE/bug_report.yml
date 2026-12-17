@@ -1,0 +1,78 @@
+name: Bug report
+description: Report a crash, visual glitch, or behaviour difference from funePLAY
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping test the HarmonyOS NEXT port! Please fill in as much detail as you can — device and version info make visual bugs much easier to track down.
+  - type: input
+    id: device
+    attributes:
+      label: Device model
+      placeholder: e.g. HUAWEI nova 14 Ultra
+    validations:
+      required: true
+  - type: input
+    id: harmony
+    attributes:
+      label: HarmonyOS version
+      placeholder: e.g. HarmonyOS 7.0.x (API 26)
+    validations:
+      required: true
+  - type: input
+    id: appver
+    attributes:
+      label: App version
+      description: Shown in AppScope/app.json5 (currently 1.0.1) or your own build
+      placeholder: "1.0.1"
+  - type: dropdown
+    id: screen
+    attributes:
+      label: Where did it happen?
+      options:
+        - Home / Quickplay
+        - Library (albums, artists, genres, songs, folders, search)
+        - Now Playing / queue / lyrics
+        - Artist page
+        - Screensaver / MV
+        - Settings / EQ
+        - Transitions / gestures / animations
+        - Audio playback
+        - Online services (lyrics, artwork, scrobbling)
+        - Build / install
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+        3. Rotate / pause / switch to ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What should happen (or what funePLAY on Android does)?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What happened instead
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots / screen recording / logs
+      description: Drag images or videos here. For logs, `hdc shell hilog | Select-String zune` is helpful.
+    validations:
+      required: false

@@ -1,0 +1,43 @@
+name: Feature request
+description: Suggest a feature or an improvement for the HarmonyOS NEXT port
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before posting, please check [ROADMAP.md](../blob/main/ROADMAP.md) — your idea may already be planned.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve?
+      description: Describe the use case or the missing funePLAY behaviour.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What should the app do? Screenshots from funePLAY on Android help.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Audio pipeline / DSP / output
+        - Library / playlists / metadata
+        - Now Playing / lyrics
+        - Artist page
+        - Screensaver / MV
+        - Settings / EQ
+        - Motion / visual parity
+        - Online services
+        - Documentation / build
+        - Other
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: This is about the music player (not the Android launcher app-list feature, which is out of scope)
+        - label: I checked ROADMAP.md and this is not already listed

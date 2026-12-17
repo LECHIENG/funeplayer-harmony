@@ -1,11 +1,11 @@
 Zune Player for HarmonyOS NEXT
 ==============================
 
-This project is a HarmonyOS NEXT port of funeplayer.
+This project is a HarmonyOS NEXT port of funePLAY (formerly funeplayer).
 
-Upstream project: funeplayer — https://github.com/seilent/funeplayer
+Upstream project: funePLAY (formerly funeplayer) — https://github.com/seilent/funePLAY
   "Launcher and music player for Android DAPs, built on the funeOS audio engine."
-  Copyright (c) seilent and funeplayer contributors, licensed under GPL-3.0-or-later.
+  Copyright (c) seilent and funePLAY contributors, licensed under GPL-3.0-or-later.
 
 UI kit: funekit — https://github.com/seilent/funekit (GPL-3.0-or-later), used as reference
 for the visual design, colour tokens, glyph tables and drawing metrics reproduced in
